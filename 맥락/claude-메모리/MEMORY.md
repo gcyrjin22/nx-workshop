@@ -1,0 +1,19 @@
+- [사용자 = DS 설계·관리자](user-ds-owner.md) — 관리 업무는 본인 몫, 개발 용어는 풀어서 설명
+- [새 문서보다 정리](feedback-organize-not-generate.md) — 기존 문서 갱신 우선, 보고는 짧게, 중첩 인스턴스도 셀 것
+- [지적하지 않는 틀](feedback-no-blame-framing.md) — 발표·보고는 결함 지적 대신 "쌓아온 것 → 다음 단계 → 함께"
+- [무조건 따르지 말고 설득](feedback-push-back.md) — 꼭 필요하면 근거 들어 설득, 아첨성 동의 금지
+- [팀 제약](project-team-constraints.md) — 관리자 겸업 · 디자이너 3명 · 이해도 중 · 팀장 설득 먼저 · 11/26 발표
+- [NX팀 분리 예정](project-nx-team-split.md) — 2026-11-30 확정 전 · AX 레거시 엄격 준수 없이 팀 자체 디자인시스템 정립 가능
+- [개발 연결 방향](project-dev-connection-approach.md) — 퍼블 협조 어려움 · 우리가 맞춤(이름 대응표) · 통로는 FO 개발자 · 통째 교체 금지 · 위키는 외부 노출 금지
+- [NX 기획 에이전트 레포](project-nx-planning-agents.md) — 우리 하네스를 그 레포의 디자인 에이전트 자리에 넣을 예정
+- [NX 워크숍 자료](project-nx-workshop.md) — 12/4·7·9 워크숍 · 자료는 하네스 밖 nx-workshop/ 폴더
+- [오글거리는 문구 금지](feedback-no-cheesy-copy.md) — 자료에 인사말·말 거는 문장·다음 일정 안내 넣지 않기
+- [검증된 값만](feedback-verified-only.md) — 반올림·보간·추정 값은 넣지 않고, 추정이면 밝히고 검증된 대안 제시
+- [AX Figma는 읽기만](feedback-ax-read-only.md) — AX Component·Foundation 절대 수정 금지, 하네스 기준은 NX_디자인
+- [값의 원천](project-value-source.md) — 정하는 동안 하네스, 확정 뒤 Figma · Figma 옮기기는 시킬 때 AI가
+- [보기는 그림으로](feedback-show-visually.md) — 고를 것은 표 · 숫자 말고 예시 화면 그림을 먼저
+- [예시 하나로 설명](feedback-explain-with-one-example.md) — 하네스 안 용어 없이 실제 화면 예시 하나로, 한 낱말 한 뜻
+- [쓰던 값 먼저](feedback-existing-values-first.md) — 쓰던 값이 있으면 묻지 말고 옮기고, 안 맞는 곳은 정할 것으로만
+- [정한 것은 다시 묻지 않기](feedback-no-reask.md) — 내 설명이 틀렸으면 바로잡아 알리기만, 결정은 그대로
+- [부품 말고 컴포넌트](feedback-say-component.md) — 디자이너와 말할 때는 '컴포넌트' (문서 낱말은 그대로)
+- [Component 문서 먼저](feedback-component-doc-first.md) — 쓰는 때 · 물을 것은 Figma Component 파일을 먼저 읽고, 답 있으면 옮기고 어긋난 곳만 의문으로
